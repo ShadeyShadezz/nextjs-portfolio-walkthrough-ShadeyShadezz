@@ -1,58 +1,38 @@
-export default function Contact() {
+export default function ContactPage() {
   return (
-    <div className="min-h-screen p-8">
-      <div className="max-w-4xl mx-auto">
-        <h1 className="text-5xl font-bold mb-12">Get In Touch</h1>
-        
-        <div className="bg-white rounded-lg shadow-lg p-8 mb-8">
-          <p className="text-xl text-gray-700 mb-8">
-            I'd love to hear from you! Feel free to reach out through any of these channels.
-          </p>
+    <section className="bg-p3r-secondary min-h-screen flex flex-col justify-center items-center text-center px-6 sm:px-12 lg:px-24">
+      <h1 className="text-3xl sm:text-4xl lg:text-5xl font-semibold text-p3r-primary mb-6">
+        Contact Me
+      </h1>
+      <p className="text-base sm:text-lg lg:text-xl text-p3r-text max-w-2xl mb-6">
+        Reach out via email or connect on social media:
+      </p>
 
-          <div className="space-y-6">
-            <div className="flex items-center gap-4">
-              <span className="text-3xl">📧</span>
-              <div>
-                <p className="font-bold text-gray-900">Email</p>
-                <p className="text-gray-600">your.email@example.com</p>
-                <p className="text-sm text-blue-600">✏️ TODO: Add your actual email</p>
-              </div>
-            </div>
+      {/* Social Links */}
+      <div className="flex space-x-8 mt-4">
+        <a
+          href="https://www.linkedin.com/in/william-andrews-030316319/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-lg sm:text-xl text-p3r-accent hover:text-p3r-primary transition-colors"
+        >
+          LinkedIn
+        </a>
 
-            <div className="flex items-center gap-4">
-              <span className="text-3xl">🔗</span>
-              <div>
-                <p className="font-bold text-gray-900">LinkedIn</p>
-                <a href="#" className="text-blue-500 hover:underline">
-                  linkedin.com/in/yourname
-                </a>
-                <p className="text-sm text-blue-600">✏️ TODO: Add your LinkedIn URL</p>
-              </div>
-            </div>
-
-            <div className="flex items-center gap-4">
-              <span className="text-3xl">💻</span>
-              <div>
-                <p className="font-bold text-gray-900">GitHub</p>
-                <a href="#" className="text-blue-500 hover:underline">
-                  github.com/yourname
-                </a>
-                <p className="text-sm text-blue-600">✏️ TODO: Add your GitHub URL</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div className="bg-green-50 border-2 border-green-200 rounded-lg p-6">
-          <h3 className="font-bold text-green-900 mb-2">💡 Optional Enhancements:</h3>
-          <ul className="text-green-800 space-y-1">
-            <li>• Add a contact form (we'll learn this in Week 4!)</li>
-            <li>• Include your location or timezone</li>
-            <li>• Add social media icons</li>
-            <li>• List your availability for projects</li>
-          </ul>
-        </div>
+        <a
+          href="https://github.com/ShadeyShadezz"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-lg sm:text-xl text-p3r-accent hover:text-p3r-primary transition-colors"
+        >
+          GitHub
+        </a>
       </div>
-    </div>
-  )
+
+      {/* Email */}
+      <p className="text-base sm:text-lg lg:text-xl text-p3r-accent mt-6">
+        wandr0057@launchpadphilly.org
+      </p>
+    </section>
+  );
 }

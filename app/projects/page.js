@@ -1,41 +1,53 @@
-export default function Projects() {
+import Image from "next/image";
+import Link from "next/link";
+
+export default function ProjectsPage() {
   return (
-    <div className="min-h-screen p-8">
-      <div className="max-w-6xl mx-auto">
-        <h1 className="text-5xl font-bold mb-12">My Projects</h1>
-        
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-8">
-          {/* Project Card Example - Duplicate this 3 times */}
-          <div className="bg-white rounded-lg shadow-lg overflow-hidden">
-            <div className="h-48 bg-gradient-to-r from-blue-400 to-blue-600 flex items-center justify-center">
-              <p className="text-white font-bold text-xl">Project Image Here</p>
-            </div>
-            <div className="p-6">
-              <h3 className="text-2xl font-bold mb-2">Project Title</h3>
-              <p className="text-gray-600 mb-4">
-                Write a brief description of your project here.
-              </p>
-              <div className="flex gap-2">
-                <span className="text-sm bg-gray-200 px-3 py-1 rounded">Tech 1</span>
-                <span className="text-sm bg-gray-200 px-3 py-1 rounded">Tech 2</span>
-              </div>
-            </div>
+    <section className="bg-p3r-secondary min-h-screen flex flex-col justify-center items-center text-center px-6 sm:px-12 lg:px-24">
+      <h1 className="text-3xl sm:text-4xl lg:text-5xl font-semibold text-p3r-primary mb-6">
+        Projects
+      </h1>
+      <p className="text-base sm:text-lg lg:text-xl text-p3r-text max-w-2xl mb-8">
+        Here are some of my projects. Click on the images to visit their pages.
+      </p>
+
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 w-full max-w-6xl">
+        {/* Najah Project */}
+        <Link href="https://404-sleep-not-found2.vercel.app/" target="_blank" className="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 transition-transform">
+          <Image
+            src="/Najah.png"
+            alt="Najah Project"
+            width={50}
+            height={50}
+            className="w-full h-auto"
+          />
+          <div className="p-4">
+            <h2 className="text-xl font-semibold text-p3r-primary mb-2">Najah</h2>
+            <p className="text-p3r-text text-base">
+              Study Buddy app project, built with React.
+            </p>
           </div>
+        </Link>
 
-          {/* TODO: Add 2 more project cards */}
-          
-        </div>
+        {/* MovieMasses Project */}
+        <Link href="https://rob-movie-masses.vercel.app/?q=anastasia" target="_blank" className="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 transition-transform">
+          <Image
+            src="/MovieMasses.png"
+            alt="MovieMasses Project"
+            width={50}
+            height={50}
+            className="w-full h-auto"
+          />
+          <div className="p-4">
+            <h2 className="text-xl font-semibold text-p3r-primary mb-2">MovieMasses</h2>
+            <p className="text-p3r-text text-base">
+              Movie Search API with React.
+            </p>
+          </div>
+        </Link>
 
-        <div className="bg-yellow-50 border-2 border-yellow-200 rounded-lg p-6">
-          <h3 className="font-bold text-yellow-900 mb-2">💡 Project Ideas:</h3>
-          <ul className="text-yellow-800 space-y-1">
-            <li>• Past school projects</li>
-            <li>• Personal coding projects</li>
-            <li>• Design work or creative projects</li>
-            <li>• Future projects you want to build (coming soon!)</li>
-          </ul>
-        </div>
+        {/* Add more projects here */}
       </div>
-    </div>
-  )
+    </section>
+  );
 }

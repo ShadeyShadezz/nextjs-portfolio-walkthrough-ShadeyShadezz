@@ -1,34 +1,54 @@
-export default function Home() {
+import Image from "next/image";
+import Link from "next/link";
+
+export default function HomePage() {
   return (
-    <div className="min-h-screen flex items-center justify-center p-8">
-      <div className="max-w-4xl text-center">
-        <h1 className="text-6xl font-bold mb-6 text-gray-900">
+    <main className="bg-p3r-secondary min-h-screen px-6 sm:px-12 lg:px-24">
+      
+      {/* Hero Section (existing content) */}
+      <section className="min-h-screen flex flex-col justify-center items-center text-center mb-16">
+        <h1 className="text-4xl sm:text-6xl lg:text-7xl font-bold text-p3r-primary mb-4 sm:mb-6">
           Welcome to My Portfolio
         </h1>
-        
-        <p className="text-xl text-gray-600 mb-8">
-          This is your homepage starter template. Customize this page to introduce yourself!
+        <p className="text-base sm:text-lg lg:text-xl text-p3r-text mb-6 sm:mb-8 max-w-2xl">
+          Welcome! I’m showcasing my projects. Feel free to explore my work below.
         </p>
+        <Link
+          href="/projects"
+          className="bg-p3r-accent text-p3r-text px-4 sm:px-6 lg:px-8 py-2 sm:py-3 lg:py-4 rounded-lg hover:bg-p3r-primary transition-colors text-sm sm:text-base lg:text-lg"
+        >
+          See My Projects
+        </Link>
+      </section>
 
-        <div className="bg-blue-50 border-2 border-blue-200 rounded-lg p-6 text-left">
-          <h2 className="text-2xl font-bold mb-4 text-blue-900">
-            📝 TODO: Customize Your Homepage
-          </h2>
-          <ul className="space-y-2 text-blue-800">
-            <li>✏️ Change the heading to include your name</li>
-            <li>✏️ Write a brief introduction about yourself</li>
-            <li>✏️ Add navigation links to your other pages</li>
-            <li>✏️ Choose your own color scheme</li>
-            <li>✏️ Make it responsive for mobile devices</li>
-          </ul>
+      {/* About Me Section */}
+      <section className="flex flex-col lg:flex-row items-center justify-center mb-16 gap-8">
+        
+        {/* Profile Picture */}
+        <div className="flex-shrink-0 w-48 h-48 sm:w-56 sm:h-56 lg:w-64 lg:h-64 mx-auto">
+          <Image
+            src="/profilepicture.jpg" // replace with your image in /public
+            alt="Profile Picture"
+            width={256}
+            height={256}
+            className="rounded-full w-full h-full object-cover shadow-lg"
+          />
         </div>
 
-        <div className="mt-8 p-4 bg-yellow-50 border-2 border-yellow-200 rounded-lg">
-          <p className="text-yellow-900 font-semibold">
-            💡 Tip: Check the README.md for detailed instructions and examples!
+        {/* About Me Text */}
+        <div className="max-w-2xl text-center lg:text-left">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-semibold text-p3r-primary mb-4">
+            About Me
+          </h2>
+          <p className="text-base sm:text-lg lg:text-xl text-p3r-text mb-4">
+            Hello! I’m William, a web developer passionate about building modern, responsive web applications. I love creating projects that are both visually appealing, aswell as functional.
+          </p>
+          <p className="text-base sm:text-lg lg:text-xl text-p3r-text">
+            I specialize in Next.js, Tailwind CSS, and responsive design. Take a look at my projects below to see my work in action.
           </p>
         </div>
-      </div>
-    </div>
-  )
+      </section>
+
+    </main>
+  );
 }
