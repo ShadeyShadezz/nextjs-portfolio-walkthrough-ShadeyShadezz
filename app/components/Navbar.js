@@ -1,4 +1,4 @@
-"use client"; // Required for state/hooks in App Router
+"use client";
 
 import Link from "next/link";
 import { useState } from "react";
@@ -8,12 +8,11 @@ export default function Navbar() {
 
   return (
     <nav className="bg-p3r-primary text-white p-4 flex flex-wrap justify-between items-center shadow-lg">
-      {/* Logo / Title */}
       <h1 className="text-2xl font-bold">P3R Portfolio</h1>
 
-      {/* Hamburger button for small screens */}
+      {/* Hamburger button */}
       <button
-        className="md:hidden block text-white text-2xl focus:outline-none"
+        className="md:hidden block text-white focus:outline-none"
         onClick={() => setIsOpen(!isOpen)}
       >
         {isOpen ? "✖" : "☰"}
